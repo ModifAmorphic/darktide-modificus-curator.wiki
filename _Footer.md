@@ -1,0 +1,1 @@
+[Releases](https://github.com/ModifAmorphic/darktide-modificus-curator/releases) | [Issue tracker](https://github.com/ModifAmorphic/darktide-modificus-curator/issues) | [Source code](https://github.com/ModifAmorphic/darktide-modificus-curator)
