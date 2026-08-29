@@ -53,9 +53,9 @@ Choose any of these methods:
 
 The mod belongs to the profile once it appears in the list. Leave **Enabled** selected to load it at launch. See [Adding Mods](https://github.com/ModifAmorphic/darktide-modificus-curator/wiki/Adding-Mods) for every add method.
 
-## Start a Modded Game
+## Start Darktide with Mods
 
-Press **LAUNCH DARKTIDE**. Curator prepares the active profile and starts Darktide through Mod Relay. The game files are not patched. Starting Darktide directly from Steam remains the vanilla path.
+Press **LAUNCH DARKTIDE**. Curator prepares the active profile and starts Darktide through Mod Relay.
 
 See [Launching Darktide](https://github.com/ModifAmorphic/darktide-modificus-curator/wiki/Launching-Darktide) for launch details and possible conflicts.
 
